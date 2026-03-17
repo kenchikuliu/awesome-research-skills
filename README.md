@@ -57,7 +57,7 @@ All tools are compatible with **Claude Code**, **OpenClaw**, or both. Skills wit
 | Repo | Description | Platform |
 |------|-------------|----------|
 | [ymx10086/ResearchClaw](https://github.com/ymx10086/ResearchClaw) | 博士生 AI 研究助手：文献综述/笔记/实验追踪/论文写作全流程，本地或云端运行 | OpenClaw |
-| [kenchikuliu/autoresearch](https://github.com/kenchikuliu/autoresearch) | 睡前定方向，醒来收结果：单 GPU 全自动跑实验、改论文的 agent 工作流 | Python |
+| [kenchikuliu/autoresearch](https://github.com/kenchikuliu/autoresearch) | Karpathy 出品：AI agent 全自动在单 GPU 上运行 LLM 训练实验。修改 `train.py` → 跑 5 分钟 → 检查 `val_bpb` → 保留/丢弃，循环过夜。人工只需编写 `program.md` 研究指令。 | Claude ​Code / Python |
 
 ## 🧰 Skill Collections
 
